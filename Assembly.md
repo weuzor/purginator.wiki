@@ -1,1 +1,9 @@
-lorem ipsum
+# Assembly
+
+## Prepare Silicone Strip
+
+## Assembly Step 1
+
+<img width="1202" alt="assembly_01" src="https://github.com/user-attachments/assets/22de08b0-0ab0-4723-bc00-9b8a3c9143d9">
+
+## 
