@@ -2,12 +2,13 @@
 
 ## Prepare Silicone Strip
 
+
 Material: 1 mm thick high temperature silicone sheet material
 Tools: Cutting board, scalpel, ruler, punch pliers.
 Printed parts: Jig for hole punching
 
 ### Cut strips
-Cut a few 20 mm (+0 -0.2 mm) wide strips from the silicone sheet, cut them to length and chamfer the edges.
+Cut a 20 mm (+0 -0.2 mm) wide strip from the silicone sheet, cut it to length and chamfer the edges.
 
 
 
