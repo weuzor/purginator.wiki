@@ -15,6 +15,10 @@ Cut a 20 mm (+0 -0.2 mm) wide strip from the silicone sheet, cut it to length an
 
 ### Punch holes
 
+<img width="1074" alt="jig" src="https://github.com/user-attachments/assets/4e85e7b4-35e3-4f77-a48e-8f4d426487a8">
+
+<img width="535" alt="punch_pliers" src="https://github.com/user-attachments/assets/3ba15c5b-99cd-4fc6-923f-06b1ff594738">
+
 Using the jig punch the required holes using the smallest hole diameter of the punch pliers.
 Alternatively the holes can also be drilled using the strip template and a hand drill, but the holes will be not as clean as with a punching tool.
 
