@@ -25,6 +25,10 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 ## Main Body
 <img width="1202" alt="assembly_01" src="https://github.com/user-attachments/assets/22de08b0-0ab0-4723-bc00-9b8a3c9143d9">
 
+<img width="786" alt="height_adjust_knob" src="https://github.com/user-attachments/assets/d5a46a37-f690-495c-93b9-e1ecddfa62a8">
+
+
+
 ## NEMA Mount
 
 <img width="599" alt="mount" src="https://github.com/user-attachments/assets/b66784c5-eabb-4124-ac9b-b317e6707de7">
