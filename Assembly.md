@@ -51,3 +51,7 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 <img width="500" alt="merge" src="https://github.com/user-attachments/assets/d8167437-ff53-4f1d-8009-2c33c85de571">
 
 <img width="500" alt="drum_assy" src="https://github.com/user-attachments/assets/5e60a794-b5f4-49ba-96e3-7f06ff96f5dc">
+
+<img width="500" alt="drum_install" src="https://github.com/user-attachments/assets/72144e32-de85-4e1b-b73a-956f8ea7b239">
+
+
