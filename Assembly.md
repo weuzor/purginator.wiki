@@ -31,7 +31,7 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 
 ## NEMA Mount
 
-<img width="500" alt="mount" src="https://github.com/user-attachments/assets/b66784c5-eabb-4124-ac9b-b317e6707de7">
+<img width="800" alt="mount" src="https://github.com/user-attachments/assets/b66784c5-eabb-4124-ac9b-b317e6707de7">
 
 <img width="500" alt="merge" src="https://github.com/user-attachments/assets/d8167437-ff53-4f1d-8009-2c33c85de571">
 
