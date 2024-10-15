@@ -23,6 +23,21 @@ Using the jig punch the required holes using the smallest hole diameter of the p
 Alternatively the holes can also be drilled using the strip template and a hand drill, but the holes will be not as clean as with a punching tool.
 
 ## Main Body
+
+### Printed Parts:
+* main_body.stl
+* bearing_lever_rh.stl
+* bearing_lever_lh.stl
+### Hardware:
+* 1  20mm M3 female threaded brass hex standoff
+* 1  M3 x 16 countersunk screw
+* 1  M3 x 12 countersunk screw
+* 4  M3 4mm heat inserts
+* 2  3x10x4 ball bearings
+* 2  M3x8 Button head screw
+
+***
+
 <img width="800" alt="assembly_01" src="https://github.com/user-attachments/assets/22de08b0-0ab0-4723-bc00-9b8a3c9143d9">
 
 <img width="500" alt="height_adjust_knob" src="https://github.com/user-attachments/assets/d5a46a37-f690-495c-93b9-e1ecddfa62a8">
