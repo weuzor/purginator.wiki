@@ -54,4 +54,6 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 
 <img width="500" alt="drum_install" src="https://github.com/user-attachments/assets/72144e32-de85-4e1b-b73a-956f8ea7b239">
 
+<img width="500" alt="elevator_sero_install" src="https://github.com/user-attachments/assets/1765c30b-3d7b-4171-9a1a-59bd197e344c">
 
+<img width="500" alt="brush_holder" src="https://github.com/user-attachments/assets/2c7deb24-e428-47cd-bb59-a17869864a93">
