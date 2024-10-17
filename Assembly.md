@@ -73,3 +73,11 @@ Install Height adjustment Knob and Spring
 ## 9. Install Brush holder
 
 <img width="500" alt="brush_install" src="https://github.com/user-attachments/assets/bfc64122-6712-4d7e-b839-d0682c2f5f32">
+
+# Extractor
+
+## 1. Assemble Screw Conveyor
+
+<img width="1083" alt="extractor_conveyor_assy" src="https://github.com/user-attachments/assets/3d188163-00e0-4de9-9b23-32920a81901d">
+
+ 
