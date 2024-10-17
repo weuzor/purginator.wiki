@@ -1,5 +1,3 @@
-
-
 # Purginator
 
 Printed Parts:
@@ -39,14 +37,13 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 
 ## Assemble Main Body
 
+### Install Bearing Levers
 
 <img width="800" alt="assembly_01" src="https://github.com/user-attachments/assets/22de08b0-0ab0-4723-bc00-9b8a3c9143d9">
 
-## Assemble NEMA Mount
+### Install Height adjustment Knob and Spring
 
 <img width="500" alt="height_adjust_knob" src="https://github.com/user-attachments/assets/d5a46a37-f690-495c-93b9-e1ecddfa62a8">
-
-
 
 ## NEMA Mount
 
