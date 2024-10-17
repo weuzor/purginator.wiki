@@ -50,9 +50,11 @@ Install Height adjustment Knob and Spring
 
 <img width="500" alt="mount" src="https://github.com/user-attachments/assets/b66784c5-eabb-4124-ac9b-b317e6707de7">
 
-## 4. lala
+## 4. Join Main Body and NEMA Mount
 
 <img width="500" alt="merge" src="https://github.com/user-attachments/assets/d8167437-ff53-4f1d-8009-2c33c85de571">
+
+## 5. 
 
 <img width="500" alt="drum_assy" src="https://github.com/user-attachments/assets/5e60a794-b5f4-49ba-96e3-7f06ff96f5dc">
 
