@@ -1,5 +1,20 @@
 # Assembly
 
+## Purginator Assembly
+
+#### Printed Parts:
+* main_body.stl
+* bearing_lever_rh.stl
+* bearing_lever_lh.stl
+
+#### Hardware:
+* 1  20mm M3 female threaded brass hex standoff
+* 1  M3 x 16 countersunk screw
+* 1  M3 x 12 countersunk screw
+* 4  M3 4mm heat inserts
+* 2  3x10x4 ball bearings
+* 2  M3x8 Button head screw
+
 ## Prepare Silicone Strip
 
 
@@ -24,17 +39,7 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 
 ## Main Body
 
-### Printed Parts:
-* main_body.stl
-* bearing_lever_rh.stl
-* bearing_lever_lh.stl
-### Hardware:
-* 1  20mm M3 female threaded brass hex standoff
-* 1  M3 x 16 countersunk screw
-* 1  M3 x 12 countersunk screw
-* 4  M3 4mm heat inserts
-* 2  3x10x4 ball bearings
-* 2  M3x8 Button head screw
+
 
 ***
 
