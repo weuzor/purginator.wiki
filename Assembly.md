@@ -62,12 +62,14 @@ Install Height adjustment Knob and Spring
 
 <img width="500" alt="drum_install" src="https://github.com/user-attachments/assets/72144e32-de85-4e1b-b73a-956f8ea7b239">
 
-## 7. Assemble Brush Holder
+## 7. Install Elevator Servo
 
 <img width="500" alt="elevator_sero_install" src="https://github.com/user-attachments/assets/1765c30b-3d7b-4171-9a1a-59bd197e344c">
 
-## Install Brush holder
+## 8. Assemble Brush Holder
 
 <img width="500" alt="brush_holder" src="https://github.com/user-attachments/assets/2c7deb24-e428-47cd-bb59-a17869864a93">
+
+## 9. Install Brush holder
 
 <img width="500" alt="brush_install" src="https://github.com/user-attachments/assets/bfc64122-6712-4d7e-b839-d0682c2f5f32">
