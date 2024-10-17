@@ -54,13 +54,19 @@ Install Height adjustment Knob and Spring
 
 <img width="500" alt="merge" src="https://github.com/user-attachments/assets/d8167437-ff53-4f1d-8009-2c33c85de571">
 
-## 5. 
+## 5. Assemble Retractor Drum
 
 <img width="500" alt="drum_assy" src="https://github.com/user-attachments/assets/5e60a794-b5f4-49ba-96e3-7f06ff96f5dc">
 
+## 6. Install Retractor Drum and Servo
+
 <img width="500" alt="drum_install" src="https://github.com/user-attachments/assets/72144e32-de85-4e1b-b73a-956f8ea7b239">
 
+## 7. Assemble Brush Holder
+
 <img width="500" alt="elevator_sero_install" src="https://github.com/user-attachments/assets/1765c30b-3d7b-4171-9a1a-59bd197e344c">
+
+## Install Brush holder
 
 <img width="500" alt="brush_holder" src="https://github.com/user-attachments/assets/2c7deb24-e428-47cd-bb59-a17869864a93">
 
