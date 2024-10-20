@@ -78,9 +78,11 @@ Install Height adjustment Knob and Spring
 
 ## 1. Assemble Screw Conveyor
 
-<img width="1083" alt="extractor_conveyor_assy" src="https://github.com/user-attachments/assets/3d188163-00e0-4de9-9b23-32920a81901d">
+<img width="500" alt="extractor_conveyor_assy" src="https://github.com/user-attachments/assets/3d188163-00e0-4de9-9b23-32920a81901d">
 
  
-<img width="1065" alt="extractor_front_endplate" src="https://github.com/user-attachments/assets/a82f7425-1069-47d8-82ba-fc2a56d77084">
+<img width="500" alt="extractor_front_endplate" src="https://github.com/user-attachments/assets/a82f7425-1069-47d8-82ba-fc2a56d77084">
 
-<img width="1286" alt="conveyor_install" src="https://github.com/user-attachments/assets/53fa5d66-71c7-4c78-8f03-8cccaa11a142">
+<img width="500" alt="conveyor_install" src="https://github.com/user-attachments/assets/53fa5d66-71c7-4c78-8f03-8cccaa11a142">
+
+<img width="500" alt="extractor_servo_install" src="https://github.com/user-attachments/assets/e17f8001-3624-4d43-8091-b348ed16a3a7">
