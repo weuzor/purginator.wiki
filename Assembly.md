@@ -2,7 +2,6 @@
 
 ## 1. Prepare Silicone Strip
 
-***
 
 Material:
 * 1 mm thick high temperature silicone sheet material
@@ -33,23 +32,17 @@ Cut a 20 mm (+0 -0.2 mm) wide strip from the silicone sheet, lengthen to 82 mm a
 Using the jig punch the required holes using the smallest hole diameter of the punch pliers.
 Alternatively the holes can also be drilled using the strip template and a hand drill, but the holes will be not as clean as with a punching tool.
 
-***
-
 ## 2. Assemble Main Body
 
-***
+Tools: 
+* soldering iron for heat insert installation
 
-
-Install Bearing Levers
-
-Tools: Soldering iron
-
-**Printed parts:**
+Printed parts:
 * main_body.stl
 * bearing_lever_rh.stl
 * bearing_lever_lh.stl
 
-**Hardware:**
+Hardware:
 * 1  20mm M3 female threaded brass hex standoff
 * 1  M3 x 16 countersunk screw
 * 1  M3 x 12 countersunk screw
