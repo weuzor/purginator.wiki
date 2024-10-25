@@ -3,24 +3,27 @@
 ## 1. Prepare Silicone Strip
 
 
-Material:
+**Material:**
 * 1 mm thick high temperature silicone sheet material
 
-Tools:
+**Tools:**
 * Cutting board
 * scalpel
 * metal  ruler
 * punch pliers.
 
-Printed parts: 
+**Printed parts: **
 * hole_punching_jig.stl
 
 ***
 
+<img width="800" alt="silicone_strip" src="https://github.com/user-attachments/assets/a1bcc0f6-7f6e-4603-b561-7c41556cf448">
+
 **Cut strip**
+
 Cut a 20 mm (+0 -0.2 mm) wide strip from the silicone sheet, lengthen to 82 mm and chamfer the edges about 1 mm.
 
-<img width="800" alt="silicone_strip" src="https://github.com/user-attachments/assets/a1bcc0f6-7f6e-4603-b561-7c41556cf448">
+
 
 
 **Punch holes**
