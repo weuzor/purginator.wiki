@@ -2,21 +2,29 @@
 
 ## 1. Prepare Silicone Strip
 
-Material: 1 mm thick high temperature silicone sheet material
+***
 
-Tools: Cutting board, scalpel, ruler, punch pliers.
+Material:
+* 1 mm thick high temperature silicone sheet material
 
-Printed parts: Jig for hole punching
+Tools:
+* Cutting board
+* scalpel
+* metal  ruler
+* punch pliers.
+
+Printed parts: 
+* hole_punching_jig.stl
 
 ***
 
-Cut strip
+**Cut strip**
 Cut a 20 mm (+0 -0.2 mm) wide strip from the silicone sheet, lengthen to 82 mm and chamfer the edges about 1 mm.
 
 <img width="800" alt="silicone_strip" src="https://github.com/user-attachments/assets/a1bcc0f6-7f6e-4603-b561-7c41556cf448">
 
 
-Punch holes
+**Punch holes**
 
 <img width="500" alt="jig" src="https://github.com/user-attachments/assets/4e85e7b4-35e3-4f77-a48e-8f4d426487a8">
 
@@ -25,16 +33,23 @@ Punch holes
 Using the jig punch the required holes using the smallest hole diameter of the punch pliers.
 Alternatively the holes can also be drilled using the strip template and a hand drill, but the holes will be not as clean as with a punching tool.
 
+***
+
 ## 2. Assemble Main Body
+
+***
+
 
 Install Bearing Levers
 
-Printed Parts:
+Tools: Soldering iron
+
+**Printed parts:**
 * main_body.stl
 * bearing_lever_rh.stl
 * bearing_lever_lh.stl
 
-Hardware:
+**Hardware:**
 * 1  20mm M3 female threaded brass hex standoff
 * 1  M3 x 16 countersunk screw
 * 1  M3 x 12 countersunk screw
