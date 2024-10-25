@@ -12,7 +12,7 @@
 * metal  ruler
 * punch pliers.
 
-**Printed parts: **
+**Printed parts:**
 * hole_punching_jig.stl
 
 ***
