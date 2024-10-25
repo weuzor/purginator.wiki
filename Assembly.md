@@ -56,7 +56,10 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 
 **Assemble and install the "bearing levers"**
 
-First install the four heat inserts (2 in main body, 1 each bearing lever)
+* Install the four heat inserts (2 in main body, 1 each bearing lever)
+* Mount one ball bearing to each lever using the M3 x 8 button head screws
+* Insert the hex standoff in the lh lever and mount the torque inducer using the M3 x 16 mm countersunk screw.
+* 
 
 
 <img width="800" alt="assembly_01" src="https://github.com/user-attachments/assets/22de08b0-0ab0-4723-bc00-9b8a3c9143d9">
