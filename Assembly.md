@@ -36,21 +36,28 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 
 ## 2. Assemble Main Body
 
-Tools: 
+**Tools:**
 * soldering iron for heat insert installation
 
-Printed parts:
+**Printed parts:**
 * main_body.stl
 * bearing_lever_rh.stl
 * bearing_lever_lh.stl
 
-Hardware:
+**Hardware:**
 * 1  20mm M3 female threaded brass hex standoff
 * 1  M3 x 16 countersunk screw
 * 1  M3 x 12 countersunk screw
 * 4  M3 4mm heat inserts
 * 2  3x10x4 ball bearings
 * 2  M3x8 Button head screw
+
+***
+
+**Assemble and install the "bearing levers"**
+
+First install the four heat inserts (2 in main body, 1 each bearing lever)
+
 
 <img width="800" alt="assembly_01" src="https://github.com/user-attachments/assets/22de08b0-0ab0-4723-bc00-9b8a3c9143d9">
 
