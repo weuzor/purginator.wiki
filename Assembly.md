@@ -110,6 +110,6 @@ Install Height adjustment Knob and Spring
 
 <img width="500" alt="conveyor_install" src="https://github.com/user-attachments/assets/53fa5d66-71c7-4c78-8f03-8cccaa11a142">
 
-## 4. 
+## 4. Install retractor servo
 
 <img width="500" alt="extractor_servo_install" src="https://github.com/user-attachments/assets/e17f8001-3624-4d43-8091-b348ed16a3a7">
