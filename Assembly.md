@@ -102,9 +102,14 @@ Install Height adjustment Knob and Spring
 
 <img width="500" alt="extractor_conveyor_assy" src="https://github.com/user-attachments/assets/3d188163-00e0-4de9-9b23-32920a81901d">
 
- 
+## 2. Mount main body front plate
+
 <img width="500" alt="extractor_front_endplate" src="https://github.com/user-attachments/assets/a82f7425-1069-47d8-82ba-fc2a56d77084">
 
+## 3. Install screw conveyor
+
 <img width="500" alt="conveyor_install" src="https://github.com/user-attachments/assets/53fa5d66-71c7-4c78-8f03-8cccaa11a142">
+
+## 4. 
 
 <img width="500" alt="extractor_servo_install" src="https://github.com/user-attachments/assets/e17f8001-3624-4d43-8091-b348ed16a3a7">
