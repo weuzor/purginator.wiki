@@ -48,7 +48,7 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 * 1  20mm M3 female threaded brass hex standoff
 * 1  M3 x 16 countersunk screw
 * 1  M3 x 12 countersunk screw
-* 4  M3 4mm heat inserts
+* 5  M3 4mm heat inserts
 * 2  3x10x4 ball bearings
 * 2  M3x8 Button head screw
 
