@@ -10,7 +10,7 @@
 * Cutting board
 * scalpel
 * metal  ruler
-* punch pliers.
+* punch pliers
 
 **Printed parts:**
 * hole_punching_jig.stl
@@ -59,12 +59,13 @@ Alternatively the holes can also be drilled using the strip template and a hand 
 * Install the four heat inserts (2 in main body, 1 each bearing lever)
 * Mount one ball bearing to each lever using the M3 x 8 button head screws
 * Insert the hex standoff in the lh lever and mount the torque inducer using the M3 x 16 mm countersunk screw.
-* 
-
+* Insert into the main body and use the M3x12 countersunk screw to mount the second bearing lever from the opposite side. 
 
 <img width="800" alt="assembly_01" src="https://github.com/user-attachments/assets/22de08b0-0ab0-4723-bc00-9b8a3c9143d9">
 
-Install Height adjustment Knob and Spring
+**Install Height adjustment Knob and Spring**
+
+* Insert the spring into the height adjustment knop, squeeze and insert in the main body as shown 
 
 <img width="500" alt="height_adjust_knob" src="https://github.com/user-attachments/assets/d5a46a37-f690-495c-93b9-e1ecddfa62a8">
 
