@@ -17,14 +17,11 @@
 
 ***
 
-<img width="800" alt="silicone_strip" src="https://github.com/user-attachments/assets/a1bcc0f6-7f6e-4603-b561-7c41556cf448">
-
 **Cut strip**
 
+<img width="800" alt="silicone_strip" src="https://github.com/user-attachments/assets/a1bcc0f6-7f6e-4603-b561-7c41556cf448">
+
 Cut a 20 mm (+0 -0.2 mm) wide strip from the silicone sheet, lengthen to 82 mm and chamfer the edges about 1 mm.
-
-
-
 
 **Punch holes**
 
